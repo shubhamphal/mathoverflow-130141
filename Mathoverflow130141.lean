@@ -1759,7 +1759,7 @@ private lemma z0t {K : Type} [Field K] {m m' : ℕ} (h : m ≤ m') {α : Type}
  (vR (padVec h) (z0F h) (fun x y k => by
   simp only [polarCoeff, z0q, map_add, aeval_rename, map_sum]
   rw [sum_eq_zero fun j _ => by split_ifs with hj <;> simp [padVec, hj], add_zero]
-  congr 1; exact congr_arg (fun f => aeval f F)
+  congr 1; congr 1; exact congr_arg (fun f => aeval f F)
    (funext fun i => by simp [padVec, i.isLt, Function.comp_apply])) (zC h) pts w).1
 private lemma z0Y {K : Type*} [Field K] {m m' : ℕ} (h : m ≤ m')
  (F : MvPolynomial (Fin m) K) {x : Fin m → K} (hx : OnCubic F x) :
@@ -2455,7 +2455,7 @@ private lemma wJ {L : Type} [Field L] [IsAlgClosed L] {H : MvPolynomial (Fin 3) 
 private lemma z0j {R S : Type*} [CommRing R] [CommRing S] (φ : R →+* S) {m : ℕ}
  (F : MvPolynomial (Fin m) R) (x y : Fin m → R) (k : ℕ) :
  polarCoeff (MvPolynomial.map φ F) (φ ∘ x) (φ ∘ y) k = φ (polarCoeff F x y k) := by
- unfold polarCoeff; rw [← Polynomial.coeff_map]; congr 1
+ unfold polarCoeff; rw [← Polynomial.coeff_map]; congr 1; congr 1
  induction F using MvPolynomial.induction_on with
  | C _ => simp [Polynomial.algebraMap_eq]
  | add p q hp hq => simp only [map_add, hp, hq, Polynomial.map_add]
@@ -4267,7 +4267,7 @@ private lemma mcE {K : Type} [Field K] (ex : Bool) (k : ℕ) (q : Fin (cB ex + k
    (ι x.2.2 + T * ι y.2.2) • (ι ∘ C ∘ q))
    (cC (c2Y (c2Y K)) ex k)).coeff 1 := by
   unfold polarCoeff; rw [MvPolynomial.aeval_def, ← cCM ι ex k, MvPolynomial.eval_map]
-  congr 2; funext i; simp only [cMV, cA0, Pi.add_apply, Pi.smul_apply, smul_eq_mul,
+  congr 3; funext i; simp only [cMV, cA0, Pi.add_apply, Pi.smul_apply, smul_eq_mul,
    Fin.cons_succ, Function.comp_apply, Pi.single_apply, Fin.ext_iff, Fin.val_succ,
    Fin.val_zero,
    Fin.val_one, map_add, map_mul]
