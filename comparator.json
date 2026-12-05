@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mathoverflow130141.birkhoff_completeness",
+    "Mathoverflow130141.polar_tangent_identity",
+    "Mathoverflow130141.plane_tangent_collapse",
+    "Mathoverflow130141.plane_cubic_medial",
+    "Mathoverflow130141.fundamental_threeVar_identities",
+    "Mathoverflow130141.tangentChord_isCubicIdentity",
+    "Mathoverflow130141.strictTangent_isStrictCubicIdentity",
+    "Mathoverflow130141.foliumSurface_smooth_and_secant",
+    "Mathoverflow130141.threeVar_and_plane_identity_iff",
+    "Mathoverflow130141.threeVar_and_plane_finite_basis",
+    "Mathoverflow130141.fourVar_not_implied_by_threeVar",
+    "Mathoverflow130141.hyperplane_stabilization",
+    "Mathoverflow130141.fourVar_surface_identities",
+    "Mathoverflow130141.sharp_fiveVar_surface_vs_threefold",
+    "Mathoverflow130141.infinite_dimension_hierarchy",
+    "Mathoverflow130141.cubicSurfaceVariety_structure",
+    "Mathoverflow130141.valued_cubic_surface_homomorphisms",
+    "Mathoverflow130141.medial_subvariety_classification",
+    "Mathoverflow130141.free_cubicSurface_algebras"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
